@@ -1,0 +1,40 @@
+{
+  "observations": 1750,
+  "position_type": "fictional constant signed dollar DV01 vector",
+  "signed_usd_dv01_by_tenor": {
+    "2 Yr": 320,
+    "5 Yr": 540,
+    "10 Yr": -280
+  },
+  "window": 500,
+  "confidence": 0.99,
+  "first_scored_date": "2020-01-06",
+  "last_scored_date": "2024-12-31",
+  "next_observation_after": "2024-12-31",
+  "historical_next_var_es_usd": [
+    11560.0,
+    13588.0
+  ],
+  "gaussian_next_var_es_usd": [
+    11422.51,
+    13087.43
+  ],
+  "historical_backtest": {
+    "forecasts": 1249,
+    "breaches": 24,
+    "observed_breach_rate": 0.019215,
+    "nominal_breach_rate": 0.01,
+    "mean_quantile_loss_usd": 139.8346,
+    "kupiec_lr": 8.437499,
+    "kupiec_chi2_p": 0.003675614887598736
+  },
+  "gaussian_backtest": {
+    "forecasts": 1249,
+    "breaches": 39,
+    "observed_breach_rate": 0.031225,
+    "nominal_breach_rate": 0.01,
+    "mean_quantile_loss_usd": 174.078,
+    "kupiec_lr": 36.365863,
+    "kupiec_chi2_p": 1.6354271953539593e-09
+  }
+}
